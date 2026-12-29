@@ -7,7 +7,10 @@ authors = [
     { name = "ravikeer-1703", email = "keerravi10@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "fastmcp>=4.2.12",
+    "sqlalchemy>=2.1.10",
+]
 
 [project.scripts]
 data-pilot-ai = "data_pilot_ai:main"
